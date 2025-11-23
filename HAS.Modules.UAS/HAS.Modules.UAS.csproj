@@ -1,0 +1,295 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <ProjectGuid>{CDFB8AB6-01D2-4308-AD55-D4C749312925}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>HAS.Modules.UAS</RootNamespace>
+    <AssemblyName>HAS.Modules.UAS</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <FileAlignment>512</FileAlignment>
+    <TargetFramework>net8.0</TargetFramework>
+	  <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+	  <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableDefaultItems>False</EnableDefaultItems>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>HAS.Modules.UAS.ico</ApplicationIcon>
+    <StartupObject>Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Areas\Admin\Controllers\AccessTokenController.cs" />
+    <Compile Include="Areas\Admin\Controllers\ApiController.cs" />
+    <Compile Include="Areas\Admin\Controllers\ApiKeyController.cs" />
+    <Compile Include="Areas\Admin\Controllers\ApiSSOController.cs" />
+    <Compile Include="Areas\Admin\Controllers\BaseController.cs" />
+    <Compile Include="Areas\Admin\Controllers\ClientController.cs" />
+    <Compile Include="Areas\Admin\Controllers\HomeController.cs" />
+    <Compile Include="Areas\Admin\Controllers\HopexController.cs" />
+    <Compile Include="Areas\Admin\Controllers\InjectLastConnectionDateFilterAttribute.cs" />
+    <Compile Include="Areas\Admin\Controllers\OpenIdController.cs" />
+    <Compile Include="Areas\Admin\Controllers\Saml2Controller.cs" />
+    <Compile Include="Areas\Admin\Controllers\WindowsController.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_AccessToken_Create.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_AccessToken_Edit.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_AccessToken_Index.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_ApiKey_Create.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_ApiKey_Index.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_Client_Create.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_Client_Edit.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_Client_Index.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_Hopex_Index.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_OpenId_Edit.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_OpenId_Index.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_SAML2_Edit.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_SAML2_Index.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_Shared_Error.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_Shared__AdminLayout.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_Shared__ValidationSummary.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views_Windows_Index.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views__ViewImports.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Areas_Admin_Views__ViewStart.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Account_AccessDenied.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Account_ChangePassword.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Account_Error.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Account_LoggedOut.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Account_Login.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Account_Logout.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Account_Mapping.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Account_TimedOut.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Password_LostPassword.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Shared__Layout.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Shared__Layout_account.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views_Shared__ValidationSummary.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views__ViewImports.cs" />
+    <Compile Include="AspNetCoreGeneratedDocument\Views__ViewStart.cs" />
+    <Compile Include="Controllers\Api\CredentialsController.cs" />
+    <Compile Include="Exceptions\NoProfileException.cs" />
+    <Compile Include="Extensions\HttpRequestExtensions.cs" />
+    <Compile Include="Extensions\IEnumerableClaimExtensions.cs" />
+    <Compile Include="Extensions\ServiceCollectionExtensions.cs" />
+    <Compile Include="Extensions\WebApplicationBuilderExtensions.cs" />
+    <Compile Include="Helpers\MappingHelper.cs" />
+    <Compile Include="Helpers\ModuleHelper.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Admin\Models\ApiKeyInfo.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Admin\Models\CompleteUserInfo.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Admin\Models\CreateApiKeyInfo.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Admin\Models\PasswordInfo.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Admin\Models\UserInfo.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Admin\RolesInjector.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\Models\ClientType.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\AccessTokenViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\ApiKeyViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\ClientInputViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\ClientViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\ErrorViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\HopexConfigViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\InputAccessTokenViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\InputApiKeyViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\OpenIdConfigViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\RolesViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\RoleViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\Saml2ConfigViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Areas\Admin\ViewModels\WindowsConfigViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Controllers\AccountController.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Controllers\Account\ApiController.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Controllers\PasswordController.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\DefaultConfiguration.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Hopex\HopexProfileService.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Hopex\HopexResourceOwnerPasswordValidator.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Hopex\HopexUserManagement.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Hopex\IdentityServerBuilderExtensions.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Hopex\PasswordGenerator.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Hopex\PasswordValidator.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Hopex\TestReservedWords.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Migrations\Application\ApplicationDbContextModelSnapshot.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Migrations\Application\InitialApplicationDbMigration.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Migrations\IdentityServer\ConfigurationDb\ConfigurationDbContextModelSnapshot.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Migrations\IdentityServer\ConfigurationDb\InitialIdentityServerConfigurationDbMigration.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Migrations\IdentityServer\ConfigurationDb\Migrate_314_to_412.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Migrations\IdentityServer\PersistedGrantDb\InitialIdentityServerPersistedGrantDbMigration.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Migrations\IdentityServer\PersistedGrantDb\Migtaiondefrom314To412.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Migrations\IdentityServer\PersistedGrantDb\PersistedGrantDbContextModelSnapshot.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\AccessToken.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\AccessTokenClaim.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\AccountOptions.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\Constants.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\Extensions.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\ExternalProvider.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\OldExternalProvider.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\OldPassword.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\ServerOption.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\TokenKind.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\UasClient.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Models\UasSettings.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Google\OpenIdConfig.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Google\OpenIdProvider.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Google\TokenGenerator.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Hopex\HopexConfig.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Hopex\HopexProvider.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\IExternalProvider.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\IIdentityProvider.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\IProviderConfig.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\ProviderConfigBase.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Saml2Constants.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Saml2\ContactPerson.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Saml2\ContactPerson1.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Saml2\IntPtrConverter.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Saml2\Saml2Config.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Saml2\Saml2CookieManager.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Saml2\Saml2Provider.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Saml2\UasOrganization.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Windows\WindowsConfig.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Providers\Windows\WindowsProvider.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\SeedData.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\AccessTokenService.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\ClientService.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\CorsPolicyService.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\ExternalProviderService.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\IAccessTokenService.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\IClientService.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\IExternalProviderService.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\ILoginResolver.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Services\LoginResolver.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Startup.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Stores\ApplicationDbContext.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Stores\ApplicationDbContextFactory.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Stores\ApplicationDbOptions.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Stores\ConfigurationDbContextFactory.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\Stores\PersistedGrantDbContextFactory.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\ChangePasswordViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\EnvironmentInputViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\EnvironmentViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\ErrorViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\GlobalViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\LoggedOutViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\LoginInputModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\LoginViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\LogoutInputModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\LogoutViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\MappingInputViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\MappingViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\RedirectViewModel.cs" />
+    <Compile Include="Mega\Has\Modules\UAS\ViewModels\ScopeViewModel.cs" />
+    <Compile Include="Microsoft\CodeAnalysis\EmbeddedAttribute.cs" />
+    <Compile Include="Middlewares\ApplicationBuilderExtensions.cs" />
+    <Compile Include="Middlewares\ETagMiddleware.cs" />
+    <Compile Include="Migrations\ApplicationDb\MultipleProviders.cs" />
+    <Compile Include="Migrations\ApplicationDb\OldPassword.cs" />
+    <Compile Include="Migrations\ApplicationDb\PasswordExpirationDate.cs" />
+    <Compile Include="Migrations\ApplicationDb\RemoveSecrets.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Services\AuthenticationFailureHandlingService.cs" />
+    <Compile Include="Services\AuthenticationFailureRepository.cs" />
+    <Compile Include="Services\CorsOriginsComparer.cs" />
+    <Compile Include="Services\CorsOriginsService.cs" />
+    <Compile Include="Services\EventManagerExtensions.cs" />
+    <Compile Include="Services\Factories\IViewModelFactory.cs" />
+    <Compile Include="Services\Factories\ViewModelFactory.cs" />
+    <Compile Include="Services\IAuthenticationFailureHandlingService.cs" />
+    <Compile Include="Services\IAuthenticationFailureRepository.cs" />
+    <Compile Include="Services\UasTokenRevocationResponseGenerator.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\NullableContextAttribute.cs" />
+    <Compile Include="ViewModels\InputLostPasswordViewModel.cs" />
+    <Compile Include="ViewModels\LostPasswordViewModel.cs" />
+    <Compile Include="ViewModels\PasswordArgs.cs" />
+    <Compile Include="ViewModels\PasswordResult.cs" />
+    <Compile Include="ViewModels\PasswordViewModel.cs" />
+    <Compile Include="ViewModels\SecretQuestion.cs" />
+  </ItemGroup>
+	
+  <ItemGroup>
+    <Reference Include="Easy-Password-Validator">
+      <HintPath>..\DLL\Easy-Password-Validator.dll</HintPath>
+    </Reference>
+    <Reference Include="HAS.Extensions.Forms">
+      <HintPath>..\DLL\HAS.Extensions.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="HAS.Extensions.Package">
+      <HintPath>..\DLL\HAS.Extensions.Package.dll</HintPath>
+    </Reference>
+    <Reference Include="HAS.Server.Commons">
+      <HintPath>..\DLL\HAS.Server.Commons.dll</HintPath>
+    </Reference>
+    <Reference Include="HAS.Server.SiteModule">
+      <HintPath>..\DLL\HAS.Server.SiteModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Hopex.ApplicationServer.WebServices">
+      <HintPath>..\DLL\Hopex.ApplicationServer.WebServices.dll</HintPath>
+    </Reference>
+    <Reference Include="IdentityModel">
+      <HintPath>..\DLL\IdentityModel.dll</HintPath>
+    </Reference>
+    <Reference Include="IdentityModel.AspNetCore">
+      <HintPath>..\DLL\IdentityModel.AspNetCore.dll</HintPath>
+    </Reference>
+    <Reference Include="IdentityModel.AspNetCore.OAuth2Introspection">
+      <HintPath>..\DLL\IdentityModel.AspNetCore.OAuth2Introspection.dll</HintPath>
+    </Reference>
+    <Reference Include="IdentityServer4">
+      <HintPath>..\DLL\IdentityServer4.dll</HintPath>
+    </Reference>
+    <Reference Include="IdentityServer4.AccessTokenValidation">
+      <HintPath>..\DLL\IdentityServer4.AccessTokenValidation.dll</HintPath>
+    </Reference>
+    <Reference Include="IdentityServer4.EntityFramework">
+      <HintPath>..\DLL\IdentityServer4.EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="IdentityServer4.EntityFramework.Storage">
+      <HintPath>..\DLL\IdentityServer4.EntityFramework.Storage.dll</HintPath>
+    </Reference>
+    <Reference Include="IdentityServer4.Storage">
+      <HintPath>..\DLL\IdentityServer4.Storage.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Authentication.JwtBearer">
+      <HintPath>..\DLL\Microsoft.AspNetCore.Authentication.JwtBearer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect">
+      <HintPath>..\DLL\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.DataProtection.EntityFrameworkCore">
+      <HintPath>..\DLL\Microsoft.AspNetCore.DataProtection.EntityFrameworkCore.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Mvc.Razor.Extensions">
+      <HintPath>..\DLL\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation">
+      <HintPath>..\DLL\Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Razor.Language">
+      <HintPath>..\DLL\Microsoft.AspNetCore.Razor.Language.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CSharpFunctionalExtensions" Version="2.36.1" />
+    <PackageReference Include="CSharpFunctionalExtensions.FluentAssertions" Version="1.1.0" />
+    <PackageReference Include="Dapper" Version="2.0.138" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="6.0.27" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="6.0.27" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="6.0.27" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="6.0.27" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.0" />
+    <PackageReference Include="Serilog" Version="2.12.0" />
+    <PackageReference Include="Sustainsys.Saml2" Version="2.9.2" />
+    <PackageReference Include="Sustainsys.Saml2.AspNetCore2" Version="2.9.2" />
+    <PackageReference Include="System.DirectoryServices.AccountManagement" Version="6.0.1" />
+    <PackageReference Include="TestableIO.System.IO.Abstractions" Version="19.2.29" />
+    <PackageReference Include="TestableIO.System.IO.Abstractions.Wrappers" Version="19.2.29" />
+	
+  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="6.35.0" />
+		<PackageReference Include="Microsoft.IdentityModel.Logging" Version="6.35.0" />
+		<PackageReference Include="Microsoft.IdentityModel.Protocols" Version="6.35.0" />
+		<PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="6.35.0" />
+		<PackageReference Include="Microsoft.IdentityModel.Tokens" Version="6.35.0" />
+	</ItemGroup>
+	
+</Project>
